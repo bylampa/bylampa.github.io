@@ -6485,7 +6485,7 @@ Lampa.Settings.listener.follow('open', function (e) {
 					},
 					field: {
 						name: 'Ts Bridge',
-						description: 'Плагин позволяет обойти черный список со стороны Torrserver'
+						description: 'Плагин позволяет обойти черный список со стороны Torrserver(работает только на Android)'
 					},
 					onChange: function(value) {
 						if (value == '1') {
