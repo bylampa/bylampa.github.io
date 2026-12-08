@@ -8,7 +8,7 @@ var plugins = Lampa.Storage.get('plugins', []);
 plugins.forEach(function (plug) {
     if (plug.url) {
         plug.url = (plug.url + '')
-            .replace('https://bylampa.github.io/weather.js', 'http://pl.bylampa.online/weather.js')
+            .replace('https://bylampa.github.io/weather.js', 'http://pl.bylampa.online/weather.js');
             .replace('https://bylampa.github.io/cardify.js', 'http://pl.bylampa.online/cardify.js');
 		    .replace('https://bylampa.github.io/bylampa_source.js', 'http://pl.bylampa.online/bylampa_source.js');
     }
