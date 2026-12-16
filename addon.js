@@ -6291,7 +6291,7 @@ Lampa.Settings.listener.follow('open', function (e) {
 						    });
 					}
 		});
-	        Lampa.SettingsApi.addParam({
+	       /* Lampa.SettingsApi.addParam({
 					component: 'add_torrent_plugin',
 					param: {
 						name: 'free_torr',
@@ -6327,7 +6327,7 @@ Lampa.Settings.listener.follow('open', function (e) {
 								$('div[data-name="free_torr"]').find('.settings-param__status').removeClass('active error wait').addClass('error')
 							}
 						}, 100);*/
-						var myResult = checkPlugin('https://bylampa.github.io/freetorr.js');
+						/*var myResult = checkPlugin('https://bylampa.github.io/freetorr.js');
                                                 var pluginsArray = Lampa.Storage.get('plugins');
                                                     setTimeout(function() {
                                                        $('div[data-name="free_torr"]').append('<div class="settings-param__status one"></div>');
@@ -6350,7 +6350,7 @@ Lampa.Settings.listener.follow('open', function (e) {
                                                         nthChildIndex = focus_back(event); // Сохраняем элемент в переменной
 						    });
 					}
-		});
+		});*/
 
 	        Lampa.SettingsApi.addParam({
 					component: 'add_torrent_plugin',
